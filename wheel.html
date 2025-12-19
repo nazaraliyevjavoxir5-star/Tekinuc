@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Wheel</title>
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+    a {
+      color: #0f0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎰 Baraban sahifasi</h1>
+<p>AYLANTIRISHNI BOSING COIN OLING VA UC YUTING</p>
+
+<a href="index.html">⬅ Orqaga</a>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Baraban</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="wheel-body">
+
+<!-- Tepada coin -->
+<div class="top-bar">
+  💰 Coin: <span id="coin">0</span>
+</div>
+
+<!-- Baraban -->
+<div class="wheel-container">
+  <div class="wheel" id="wheel">🎁</div>
+  <button onclick="spinWheel()">AYLANTIRISH</button>
+  <p id="info"></p>
+</div>
+
+<!-- UC bo‘lim -->
+<div class="uc-box">
+  <h3>100 COINDA 60 UC OLASIZ</h3>
+  <button id="ucBtn" onclick="goTelegram()" disabled>UC OLISH</button>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
